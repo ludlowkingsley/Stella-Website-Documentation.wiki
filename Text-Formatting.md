@@ -1,15 +1,15 @@
-## Inputs
-### Kicker 
+# Inputs
+## Kicker 
 
 Text that exists above title. Defaulted as an uppercase h6 tag
 
  
-### Title
+## Title
 * Main title 
 * Bolding text will change color
  
 
-### Select between title tags (font sizes):
+## Select between title tags (font sizes):
 
 **H1:**
 * Font: degular
@@ -45,11 +45,11 @@ Text that exists above title. Defaulted as an uppercase h6 tag
 * Mobile: 17px
  
 
-### Description / Content
+## Description / Content
 Italicize to make citation text (font-size: 12px)
  
 
-### Select between paragraph tags (font sizes):
+## Select between paragraph tags (font sizes):
 
 **p1:**
 * Font: Apercu
