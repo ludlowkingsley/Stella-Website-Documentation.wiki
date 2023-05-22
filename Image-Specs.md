@@ -1,51 +1,73 @@
-## Treatments
+# Treatment & Symptoms
 
-**Treatment & Symptoms Featured Image:** 1000x1355
+**Treatment & Symptoms Featured Image**: 1000x1355
 
-**Treatment & Symptoms Header Image:** 1000x1253
+**Treatment & Symptoms Header Image**: 1000x1253
 
-**Treatment Hero Image:** 1000x736
+**Treatment Hero Image**: 1000x736
 
-**Symptom Background Image/Animation:** 827x740 (_Can be adjusted_)
+**Symptom Background Image/Animation**: 827x740 (_Can be adjusted_)
 
-**Treatment Cards & Care Process:** Full Card Image 860x1140
+**Treatment Cards & Care Process**: Full Card Image 860x1140
 
-**Treatment Icons:** 30x30 (Svg)
+Treatment Icons: **30x30** (_Svg_)
 
+# Cards & Cards Slider
 
-## Cards
+## Full Image 
 
-**Card Slider:** Full Image 1500x885
+_Choose from "Card Size"_
 
-**Card Slider:** Full Image Mobile: 750x1000
+### Card Sizes
 
-**Card Slider:** Thumbnail Image: 400x400
+**Large**: 860x1140
 
-**Care Plan Icons:** 30x30 (_svg_)
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.45.02%20PM.png)
 
-**Partners Logo:** 500x height can anything, I’ll contain by width
+**Medium**: 860x1060
 
-**Partners Full Bleed Image:** 700x440
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.46.31%20PM.png)
 
-**About Image:** 1500x1435
+**Small**: 640x830
 
-**Testimonial Thumbnail:** 960x1650
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.46.56%20PM.png)
 
+**Extra Small**: TBD
 
-## Resource Sizes:
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.28.24%20PM.png)
 
-**Resource Detail Page Hero Image:** 2000x1114
+## Thumbnail Image
 
-**Resource Featured Main Landscape Image:** 800x545
+**Thumbnail Image**: 400x400
 
+# Plans & Partners
 
-**Resource Landing Item Image:** 1000x540 (_the image that will appear on desktop on the resource landing page tiles_)
+**Care Plan Icons**: 30x30 (_svg_)
 
-**Resource Spotlight Image:** 1000x736 (_for when a resource is selected as the main spotlight item on the resource landing page_)
+**Partners Logo**: 500x (_height can anything, I’ll contain by width_)
 
-**Resources Portrait Featured Image:** 546x820 (_For Featured Items that require a different size per design. If this doesn't exist it will just crop the featured image_) 
+**Partners Full Bleed Image**: 700x440
 
-**Resources Featured Secondary Image:** 580x440
+# About
 
-**Resources Thumbnail Image:** 800x800 (_Used for Mobile & Small Featured Areas like pictured below_) 
+**About Image**: 1500x1435
 
+# Testimonials
+
+**Testimonial Thumbnail**: 960x1650
+
+# Resources
+
+**Resource Detail Page Hero Image**: 2000x1114
+
+**Resource Featured Main Landscape Image**: 800x545
+
+**Resource Landing Item Image**: 1000x540 (_the image that will appear on desktop on the resource landing page tiles_)
+
+**Resource Spotlight Image**: 1000x736 (_for when a resource is selected as the main spotlight item on the resource landing page_)
+
+**Resources Portrait Featured Image**: 546x820 (_For Featured Items that require a different size per design. If this doesn't exist it will just crop the featured image_)
+
+**Resources Featured Secondary Image**: 580x440
+
+**Resources Thumbnail Image**: 800x800 (Used for Mobile & Small Featured Areas like pictured below) 
