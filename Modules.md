@@ -18,7 +18,23 @@ _Location will show map with location_
 
 # Cards (Formerly Cards Slider)
 
+## Full Image 
 
+_Choose from "Card Size"_
+
+### Card Sizes
+
+**Large**: 860x1140
+
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.45.02%20PM.png)
+
+**Medium**: 860x1060
+
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.46.31%20PM.png)
+
+**Small**: 640x830
+
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.46.56%20PM.png)
 
 **Example:**
 
