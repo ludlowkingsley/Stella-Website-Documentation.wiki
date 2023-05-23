@@ -16,3 +16,11 @@ _Location will show map with location_
 
 ![](https://stellacenter.com/files/screenshot-2023-02-06-at-23845-pm_12353.png)
 
+# Cards (Formerly Cards Slider)
+
+
+
+**Example:**
+
+![](https://stellacenter.com/files/screenshot-2023-01-17-at-51550-pm_97492.png)
+
