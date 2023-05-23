@@ -4,20 +4,20 @@
 
 `2000x1095`
 
-### Example:
+## Example:
 
 ![](https://stellacenter.com/files/screenshot-2023-01-17-at-51334-pm_95129.png)
 
 
 # Hero with column
 
-### Image Size: 
+## Image Size: 
 
 `1000x736`
 
 _Location will show map with location_
 
-### Example:
+## Example:
 
 ![](https://stellacenter.com/files/screenshot-2023-02-06-at-23845-pm_12353.png)
 
@@ -57,7 +57,7 @@ _Choose from "Card Size"_
 
 # Stat Cards Grid
 
-**Example:**
+## Example:
 
 ![](https://stellacenter.com/files/screenshot-2023-05-22-at-22744-pm_80089.png)
 
@@ -73,7 +73,7 @@ _Choose from "Card Size"_
 
 `750x1000`
 
-**Example:**
+## Example:
 
 ![](https://stellacenter.com/files/screenshot-2023-01-17-at-51610-pm_97521.png)
 
