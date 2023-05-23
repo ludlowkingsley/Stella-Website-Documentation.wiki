@@ -32,13 +32,13 @@ _Choose from "Card Size"_
 
 ![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.46.56%20PM.png)
 
-### Card Stats Grid
-
-![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.28.24%20PM.png)
-
-## Thumbnail Image
+### Thumbnail Image
 
 **Thumbnail Image**: 400x400
+
+## Card Stats Grid
+
+![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.28.24%20PM.png)
 
 # Plans & Partners
 
