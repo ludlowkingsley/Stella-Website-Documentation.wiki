@@ -1,6 +1,6 @@
 # Hero
 
-### Image Size: 
+## Image Size: 
 
 `2000x1095`
 
