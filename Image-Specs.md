@@ -62,7 +62,15 @@ _Choose from "Card Size"_
 
 # Resources
 
+## Main Image Sizes (Phasing out the rest of the image sizes)
+
+**Resource Landing Item Image**: 1000x540 (_the image that will appear on desktop on the resource landing page tiles_)
+
+**Resources Portrait Featured Image**: 546x820 (_For Featured Items that require a different size per design. If this doesn't exist it will just crop the featured image_)
+
 **Resource Detail Page Hero Image**: 2000x1114
+
+## Sizes we are retiring
 
 **Resource Featured Main Landscape Image**: 800x545
 
