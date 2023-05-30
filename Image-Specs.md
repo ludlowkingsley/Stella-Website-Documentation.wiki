@@ -1,3 +1,7 @@
+# Header
+
+**Featured Items:** 165x115
+
 # Treatment & Symptoms
 
 **Treatment & Symptoms Featured Image**: 1000x1355
