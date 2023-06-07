@@ -6,8 +6,6 @@
 
 **Treatment & Symptoms Featured Image**: 1000x1355
 
-**Treatment & Symptoms Header Image**: 1000x1253
-
 **Treatment Hero Image**: 1000x736
 
 **Symptom Background Image/Animation**: 827x740 (_Can be adjusted_)
