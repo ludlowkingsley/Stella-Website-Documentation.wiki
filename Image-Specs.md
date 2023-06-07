@@ -2,6 +2,10 @@
 
 **Featured Items:** 165x115
 
+# Hero
+
+**Specs:** 2000x1095
+
 # Treatment & Symptoms
 
 **Treatment & Symptoms Featured Image**: 1000x1355
