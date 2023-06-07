@@ -32,10 +32,6 @@ _Choose from "Card Size"_
 
 **Small**: 640x830
 
-![](https://stellacenter.com/files/Screenshot%202023-05-19%20at%204.46.56%20PM.png)
-
-### Thumbnail Image
-
 **Thumbnail Image**: 400x400
 
 ## Card Stats Grid
