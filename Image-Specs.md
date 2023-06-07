@@ -10,11 +10,11 @@
 
 **Symptom Background Image/Animation**: 827x740 (_Can be adjusted_)
 
-**Treatment Cards & Care Process**: Full Card Image 860x1140
-
 Treatment Icons: **30x30** (_Svg_)
 
 # Cards & Cards Slider
+
+**Treatment Cards & Care Process**: Full Card Image 860x1140
 
 ## Full Image 
 
