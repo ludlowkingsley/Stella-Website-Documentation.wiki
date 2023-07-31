@@ -63,13 +63,15 @@ _Choose from "Card Size"_
 ![](https://stellacenter.com/files/img.png)
 
 **Image 1**: 1500x1527
+
 **Image 2**: 1500x735
+
 **Image 3**: 1500 x 855
+
 **Image 4**: 1500 x 1085
+
 **Image 5**: 1500x1500
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+
 
 # Resources
 
