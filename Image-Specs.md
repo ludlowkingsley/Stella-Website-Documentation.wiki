@@ -72,6 +72,11 @@ _Choose from "Card Size"_
 
 **Image 5**: 1500x1500
 
+# Video
+
+**Image Size**: 2000x1100
+**Aspect Ratio**: 16:9
+
 
 # Resources
 
