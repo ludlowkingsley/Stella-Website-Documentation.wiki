@@ -1,6 +1,6 @@
 # Header
 
-**Featured Items:** 165x115
+**Featured Items:** 750x540
 
 # Hero
 
@@ -8,7 +8,7 @@
 
 # Treatment & Symptoms
 
-**Treatment & Symptoms Featured Image**: 1000x1355
+**Treatment & Symptoms Featured Image**: 1500x1080 (Used for dropdowns)
 
 **Treatment Hero Image**: 1000x736
 
@@ -16,9 +16,14 @@
 
 Treatment Icons: **30x30** (_Svg_)
 
+# Full Size Cards
+
+**Image Size**: 1500x885
+
+**Mobile Image**: 750x1000
+
 # Cards & Cards Slider
 
-**Treatment Cards & Care Process**: Full Card Image 860x1140
 
 ## Full Image 
 
