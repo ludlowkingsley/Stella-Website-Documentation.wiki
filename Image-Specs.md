@@ -58,6 +58,19 @@ _Choose from "Card Size"_
 
 **Testimonial Thumbnail**: 960x1650
 
+# Data gallery
+
+![](https://stellacenter.com/files/img.png)
+
+**Image 1**: 1500x1527
+**Image 2**: 1500x735
+**Image 3**: 1500 x 855
+**Image 4**: 1500 x 1085
+**Image 5**: 1500x1500
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
 # Resources
 
 ## Main Image Sizes (Phasing out the rest of the image sizes)
@@ -81,3 +94,5 @@ _Choose from "Card Size"_
 **Resources Featured Secondary Image**: 580x440
 
 **Resources Thumbnail Image**: 800x800 (Used for Mobile & Small Featured Areas like pictured below) 
+
+
